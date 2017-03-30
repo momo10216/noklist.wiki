@@ -12,8 +12,8 @@ The following types are supported:
 - text: Text (single line) entry. No parameters supported.
 - date: Date entry. No parameters supported.
 - range: Input number range: Parameter 1: Start value, Parameter 2: End value, Parameter 3: Increase Step value.
-- textarea: Text (multiple lines) entry. Parameter 1: Amount of rows, Parameter 2: Amount of columns.
 - select: Drop down selection. Parameters are used for value list.
+- textarea (not yet released): Text (multiple lines) entry. Parameter 1: Amount of rows, Parameter 2: Amount of columns.
 
 ### Example of a column configuration
     TextCol=text
