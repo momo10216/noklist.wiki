@@ -21,3 +21,16 @@ The following types are supported:
     RangeCol=range(1,9,2)
     TextareaCol=textarea(5,40)
     SelectCol=select(Option 1,Option 2,Option 3,Option 4)
+
+## Tab "List"
+- Columns display
+- Sort column
+- Sort direction
+- Detail link column
+- Show header
+- Table width
+- Center table
+- Border type
+- Cell padding
+- Pre text
+- Post text
