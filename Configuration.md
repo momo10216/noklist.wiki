@@ -26,11 +26,14 @@ The following types are supported:
 - Columns display: Define the columns and place to be used in the list.
 - Sort column: Define the column which should be used for sorting.
 - Sort direction: Define the sorting direction.
+- Allow sort: Is it allowed for the visitor to manually sort?
 - Detail link column: Define which column should be used for detail link. Leave it empty for no details.
 - Show header: Should the column name be displayed or not? If not, no manual sorting possible.
 - Table width: None=only use the needed space, percent=Use the percent of available space.
 - Center table: Center the table?
 - Border type: Define the border type to be used.
 - Cell padding: define the cell padding size to be used.
+- Allow export: Allow export to the visitors?
+- Allow import: Allow import for the one who have change access?
 - Pre text: HTML text before the table.
 - Post text: HTML text after the table.
