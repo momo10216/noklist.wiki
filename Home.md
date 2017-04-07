@@ -8,3 +8,5 @@ It provides the following features:
 - Full support of add / edit / delete of entries in the frontend
 - Read access can be managed by the menu entry
 - Change access can be managed by the menu configuration
+- Export / import as CSV
+- Pre- & Post-Text
