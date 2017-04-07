@@ -13,7 +13,12 @@ The following types are supported:
 - date: Date entry. No parameters supported.
 - range: Input number range: Parameter 1: Start value, Parameter 2: End value, Parameter 3: Increase Step value.
 - select: Drop down selection. Parameters are used for value list.
-- textarea (not yet released): Text (multiple lines) entry. Parameter 1: Amount of rows, Parameter 2: Amount of columns.
+- multiselect: Same as select but allows multiple choices which will be stored comma separated.
+- textarea: Text (multiple lines) entry. Parameter 1: Amount of rows, Parameter 2: Amount of columns.
+- htmlarea: HTML formated text. Parameter 1: Height in px or %, Parameter 2: Width in px or %, Parameter 3: Amount of rows, Parameter 4: Amount of columns.
+- number: Number entry. No parameters supported.
+- createby,updateby: ReadOnly field. Will set users name while inserting / updating a record.
+- createdate,updatedate: ReadOnly field. Will set the current timestamp while inserting / updating a record.
 
 ### Example of a column configuration
     TextCol=text
