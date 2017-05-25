@@ -10,3 +10,4 @@ It provides the following features:
 - Change access can be managed by the menu configuration
 - Export / import as CSV
 - Pre- & Post-Text
+- List- & Detail-View
