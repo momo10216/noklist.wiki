@@ -19,7 +19,7 @@ The following types are supported:
 - number: Number entry. No parameters supported.
 - createby,updateby: ReadOnly field. Will set users name while inserting / updating a record. No parameters supported.
 - createdate,updatedate: ReadOnly field. Will set the current timestamp while inserting / updating a record. No parameters supported.
-- url: Like text. Will be displayed as link. No parameters supported.
+- url: Like text. Will be displayed as link. Parameter 1: New window (0=no / 1=yes), Parameter 2: Linktext.
 - boolean: Storing Yes/No values. No parameters supported.
 
 ### Example of a column configuration
