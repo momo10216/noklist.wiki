@@ -17,8 +17,10 @@ The following types are supported:
 - textarea: Text (multiple lines) entry. Parameter 1: Amount of rows, Parameter 2: Amount of columns.
 - htmlarea: HTML formated text. Parameter 1: Height in px or %, Parameter 2: Width in px or %, Parameter 3: Amount of rows, Parameter 4: Amount of columns.
 - number: Number entry. No parameters supported.
-- createby,updateby: ReadOnly field. Will set users name while inserting / updating a record.
-- createdate,updatedate: ReadOnly field. Will set the current timestamp while inserting / updating a record.
+- createby,updateby: ReadOnly field. Will set users name while inserting / updating a record. No parameters supported.
+- createdate,updatedate: ReadOnly field. Will set the current timestamp while inserting / updating a record. No parameters supported.
+- url: Like text. Will be displayed as link. No parameters supported.
+- boolean: Storing Yes/No values. No parameters supported.
 
 ### Example of a column configuration
     TextCol=text
