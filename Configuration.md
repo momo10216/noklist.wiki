@@ -38,7 +38,8 @@ The following types are supported:
 - Center table: Center the table?
 - Border type: Define the border type to be used.
 - Cell padding: define the cell padding size to be used.
-- Allow export: Allow export to the visitors?
-- Allow import: Allow import for the one who have change access?
+- CSV export: Allow CSV export to the visitors?
+- CSV import: Allow CSV import for the one who have change access?
+- JSON export: Allow JSON export to the visitors?
 - Pre text: HTML text before the table.
 - Post text: HTML text after the table.
