@@ -43,5 +43,6 @@ The following types are supported:
 - CSV export: Allow CSV export to the visitors?
 - CSV import: Allow CSV import for the one who have change access?
 - JSON export: Allow JSON export to the visitors?
+- JSON-Link: Show JSON export link?
 - Pre text: HTML text before the table.
 - Post text: HTML text after the table.
